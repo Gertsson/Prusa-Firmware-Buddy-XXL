@@ -345,11 +345,11 @@ private:
 #else
     static constexpr float scale_default = 0.0192f;
 #endif
-    static constexpr float thresholdStatic = -125.f;
+    static constexpr float thresholdStatic = -65.f;
 #if HAS_INDX()
     static constexpr float thresholdContinuous = -50.f;
 #else
-    static constexpr float thresholdContinuous = -40.f;
+    static constexpr float thresholdContinuous = -20.f;
 #endif
     static constexpr float hysteresis = 80.f;
 
