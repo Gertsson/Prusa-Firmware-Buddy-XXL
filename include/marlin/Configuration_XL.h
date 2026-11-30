@@ -778,8 +778,8 @@
 #define Z_MAX_OFFSET 1.45f
 
 // The size of the print bed
-#define X_BED_SIZE 360
-#define Y_BED_SIZE 360
+#define X_BED_SIZE 550
+#define Y_BED_SIZE 550
 #define Z_SIZE (368.660f - Z_MIN_OFFSET)
 
 // Travel limits (mm) after homing, corresponding to endstop positions. default x -2.5 y -7.3
