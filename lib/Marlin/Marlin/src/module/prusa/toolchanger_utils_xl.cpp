@@ -240,10 +240,14 @@ const PrusaToolInfo &PrusaToolChangerUtils::get_tool_info(PhysicalToolIndex tool
 }
 
 bool PrusaToolChangerUtils::is_tool_info_valid(PhysicalToolIndex tool, const PrusaToolInfo &info) const {
-    const PrusaToolInfo synthetic = create_default_tool_info(tool);
+    // We disable the distance constraint so that tools can be moved to any dock.
+    return true; 
+
+    /* Keept until verified that it worksconst PrusaToolInfo synthetic = create_default_tool_info(tool);
     const auto dx = info.dock_x - synthetic.dock_x;
     const auto dy = info.dock_y - synthetic.dock_y;
     return sqrt(pow(dx, 2) + pow(dy, 2)) < DOCK_INVALID_OFFSET_MM;
+    */
 }
 
 PrusaToolChangerUtils::StepperConfigGuard::StepperConfigGuard() {
